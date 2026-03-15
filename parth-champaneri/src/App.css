@@ -1,38 +1,365 @@
-.App {
+/* ============================================
+   Portfolio Builder — Notion-like Theme
+   ============================================ */
+
+/* Layout */
+.portfolio {
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 24px 80px;
+}
+
+/* Banner */
+.banner {
+  width: 100%;
+  height: 280px;
+  overflow: hidden;
+  position: relative;
+}
+
+.banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Profile Header */
+.profile-header {
+  margin-top: -48px;
+  margin-bottom: 40px;
+}
+
+.profile-photo-wrapper {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  margin-bottom: 16px;
+}
+
+.profile-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile-name {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #37352f;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin-bottom: 4px;
+}
+
+.profile-title {
+  font-size: 1.1rem;
+  color: #787774;
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+
+.profile-bio {
+  font-size: 0.95rem;
+  color: #55534e;
+  max-width: 560px;
+  margin-bottom: 16px;
+}
+
+/* Contact Links */
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.contact-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  font-size: 0.8rem;
+  color: #55534e;
+  background: #f7f6f3;
+  border-radius: 4px;
+  transition: background 0.15s;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.contact-chip:hover {
+  background: #eeedea;
+  color: #37352f;
+}
+
+/* Sections */
+.section {
+  margin-bottom: 48px;
+}
+
+.section-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #37352f;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e9e9e7;
+  letter-spacing: -0.01em;
+}
+
+.section-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Cards */
+.card {
+  border: 1px solid #e9e9e7;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #ffffff;
+  transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+.card:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  border-color: #dddbd7;
+}
+
+.card-media {
+  width: 100%;
+  max-height: 240px;
+  overflow: hidden;
+  background: #f7f6f3;
+}
+
+.card-media img,
+.card-media video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.card-body {
+  padding: 16px 20px;
+}
+
+.card-header {
+  cursor: pointer;
+  position: relative;
+  user-select: none;
+}
+
+.card-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.card-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #37352f;
+  margin: 0;
+}
+
+.card-date {
+  font-size: 0.8rem;
+  color: #a09f9c;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.card-company {
+  font-size: 0.9rem;
+  color: #787774;
+  margin-top: 2px;
+  margin-bottom: 4px;
+}
+
+.card-summary {
+  font-size: 0.88rem;
+  color: #55534e;
+  margin-top: 6px;
+  line-height: 1.5;
+}
+
+/* Tags */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 2px 8px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #787774;
+  background: #f7f6f3;
+  border-radius: 3px;
+}
+
+/* Expand Button */
+.expand-btn {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: none;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+  color: #a09f9c;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s, color 0.15s;
+}
+
+.expand-btn:hover {
+  background: #f7f6f3;
+  color: #37352f;
+}
+
+/* Card Details (expanded) */
+.card-details {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #f1f1ef;
+  animation: fadeIn 0.2s ease;
+}
+
+.card-description {
+  font-size: 0.88rem;
+  color: #55534e;
+  line-height: 1.7;
+}
+
+.card-description p {
+  margin-bottom: 8px;
+}
+
+.card-description p:empty {
+  display: none;
+}
+
+.card-link {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #2eaadc;
+  transition: opacity 0.15s;
+}
+
+.card-link:hover {
+  opacity: 0.8;
+  color: #2eaadc;
+}
+
+/* Skills */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.skill-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.skill-category {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #787774;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.skill-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.skill-chip {
+  display: inline-block;
+  padding: 3px 10px;
+  font-size: 0.8rem;
+  color: #37352f;
+  background: #f7f6f3;
+  border-radius: 4px;
+  transition: background 0.15s;
+}
+
+.skill-chip:hover {
+  background: #eeedea;
+}
+
+/* Education Card — no expand */
+.education-card .card-body {
+  padding: 16px 20px;
+}
+
+/* Footer */
+.footer {
+  margin-top: 60px;
+  padding-top: 20px;
+  border-top: 1px solid #e9e9e7;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.footer p {
+  font-size: 0.8rem;
+  color: #a09f9c;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
+/* Animation */
+@keyframes fadeIn {
   from {
-    transform: rotate(0deg);
+    opacity: 0;
+    transform: translateY(-4px);
   }
   to {
-    transform: rotate(360deg);
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .container {
+    padding: 0 16px 60px;
+  }
+
+  .banner {
+    height: 180px;
+  }
+
+  .profile-name {
+    font-size: 1.6rem;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .contact-links {
+    gap: 6px;
   }
 }

@@ -1,0 +1,91 @@
+{
+  "banner": {
+    "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1600&h=400&fit=crop",
+    "alt": "Workspace banner"
+  },
+  "profile": {
+    "photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop&crop=face",
+    "name": "Alex Johnson",
+    "title": "Full-Stack Developer & Designer",
+    "bio": "Passionate about building beautiful, functional products that solve real problems. I love working at the intersection of design and engineering.",
+    "location": "San Francisco, CA"
+  },
+  "contact": {
+    "email": "alex@example.com",
+    "phone": "+1 (555) 123-4567",
+    "website": "https://alexjohnson.dev",
+    "linkedin": "https://linkedin.com/in/alexjohnson",
+    "github": "https://github.com/alexjohnson",
+    "twitter": "https://twitter.com/alexjohnson"
+  },
+  "projects": [
+    {
+      "title": "TaskFlow",
+      "summary": "A project management tool built for small teams that prefer simplicity over complexity.",
+      "description": "TaskFlow is a lightweight project management application designed for teams of 2-10 people. Built with React and Node.js, it features real-time collaboration, kanban boards, and automated workflows. The app processes over 10,000 tasks daily and has been adopted by 500+ teams worldwide.\n\nKey features include drag-and-drop task management, real-time notifications, integration with Slack and GitHub, and customizable workflow automations.",
+      "image": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=600&h=400&fit=crop",
+      "tags": ["React", "Node.js", "PostgreSQL", "WebSocket"],
+      "link": "https://github.com/alexjohnson/taskflow",
+      "date": "2025"
+    },
+    {
+      "title": "Pixel",
+      "summary": "An AI-powered image editing tool that makes professional photo editing accessible to everyone.",
+      "description": "Pixel leverages machine learning models to provide one-click photo enhancements, background removal, and style transfer. The application processes images client-side using TensorFlow.js for privacy and speed.\n\nBuilt as a progressive web app, Pixel works offline and supports batch processing. It has been featured on Product Hunt and has over 25,000 monthly active users.",
+      "video": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "tags": ["Python", "TensorFlow", "React", "AWS"],
+      "link": "https://github.com/alexjohnson/pixel",
+      "date": "2024"
+    },
+    {
+      "title": "DevBlog Engine",
+      "summary": "A minimal, markdown-based blogging platform built for developers who want to own their content.",
+      "description": "DevBlog Engine is a static site generator optimized for technical writing. It supports syntax highlighting for 50+ languages, LaTeX math rendering, and automatic OG image generation.\n\nThe engine compiles markdown files into optimized static HTML with perfect Lighthouse scores. It includes built-in RSS feeds, sitemap generation, and SEO optimization.",
+      "image": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=600&h=400&fit=crop",
+      "tags": ["TypeScript", "Next.js", "MDX"],
+      "link": "https://github.com/alexjohnson/devblog",
+      "date": "2024"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Stripe",
+      "role": "Senior Software Engineer",
+      "period": "2023 - Present",
+      "summary": "Leading development of payment infrastructure serving millions of transactions daily.",
+      "description": "At Stripe, I lead a team of 5 engineers working on the core payments processing pipeline. Key accomplishments include:\n\n• Redesigned the retry logic for failed payments, reducing payment failures by 23%\n• Built a real-time fraud detection module processing 50K+ transactions per minute\n• Mentored 3 junior engineers through the promotion process\n• Led the migration from monolithic architecture to microservices for the billing module",
+      "tags": ["Ruby", "Go", "Kubernetes", "gRPC"]
+    },
+    {
+      "company": "Vercel",
+      "role": "Software Engineer",
+      "period": "2021 - 2023",
+      "summary": "Built developer tools and improved the deployment pipeline for Next.js applications.",
+      "description": "Worked on the Vercel platform team focusing on deployment infrastructure and developer experience.\n\n• Developed the incremental static regeneration caching layer, improving build times by 40%\n• Created a CLI tool for local development that mirrors production edge functions\n• Contributed to the Next.js open-source framework with 15+ merged PRs\n• Reduced cold start times for serverless functions by 60% through V8 snapshot optimization",
+      "tags": ["TypeScript", "Next.js", "AWS", "Rust"]
+    },
+    {
+      "company": "Freelance",
+      "role": "Full-Stack Developer",
+      "period": "2019 - 2021",
+      "summary": "Built web applications and mobile apps for startups and small businesses.",
+      "description": "Worked with 12+ clients across various industries including healthcare, e-commerce, and education.\n\n• Delivered a telemedicine platform serving 5,000+ patients for a healthcare startup\n• Built an e-commerce site that processed $2M+ in transactions in its first year\n• Developed a mobile learning app with 10,000+ downloads on the App Store\n• Maintained a 100% client satisfaction rate with all projects delivered on time",
+      "tags": ["React", "React Native", "Node.js", "Firebase"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of California, Berkeley",
+      "degree": "B.S. Computer Science",
+      "period": "2015 - 2019",
+      "details": "Focus on distributed systems and machine learning. Dean's List all semesters. Teaching assistant for CS 61B Data Structures."
+    }
+  ],
+  "skills": [
+    { "category": "Languages", "items": ["JavaScript", "TypeScript", "Python", "Go", "Ruby", "Rust"] },
+    { "category": "Frontend", "items": ["React", "Next.js", "Vue.js", "Tailwind CSS", "HTML/CSS"] },
+    { "category": "Backend", "items": ["Node.js", "Express", "Django", "PostgreSQL", "Redis", "GraphQL"] },
+    { "category": "DevOps", "items": ["Docker", "Kubernetes", "AWS", "GCP", "Terraform", "CI/CD"] },
+    { "category": "Tools", "items": ["Git", "Figma", "VS Code", "Vim", "Linux"] }
+  ]
+}
